@@ -1,0 +1,5 @@
+# Ignore binary folders
+bin/
+
+# Ignore database files
+*.db
