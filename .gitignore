@@ -3,3 +3,6 @@ bin/
 
 # Ignore database files
 *.db
+
+# Ignore text files
+*.txt
